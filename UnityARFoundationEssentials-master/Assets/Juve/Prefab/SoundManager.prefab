@@ -1,0 +1,278 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &928641646747951512
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 928641646747951526}
+  - component: {fileID: 928641646747951513}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &928641646747951526
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928641646747951512}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &928641646747951513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928641646747951512}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01d46a3a16da3364d8904fae63a6e930, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Sounds:
+  - name: GhostMasterBGM
+    clip: {fileID: 8300000, guid: d53d6acc1efce1e4296fdd63d421a1a1, type: 3}
+    PlayOnAwake: 1
+    Loop: 1
+    vol: 0.47
+    pitch: 0.9
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: HunterBGM
+    clip: {fileID: 8300000, guid: 1848e5c0f65bc1542a32b7b6c41f30a4, type: 3}
+    PlayOnAwake: 0
+    Loop: 1
+    vol: 0.53
+    pitch: 0.44
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: Click
+    clip: {fileID: 8300000, guid: c4332a7ca89c64f9d9b298b53dd4a845, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.293
+    pitch: 1
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: GhostAppear
+    clip: {fileID: 8300000, guid: af6edb08e1f686041a968120f681aff9, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.146
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: GhostDeath
+    clip: {fileID: 8300000, guid: 4c37edf4b76894d469070cadd30e3d3d, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.695
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: Shoot
+    clip: {fileID: 8300000, guid: f7efa809e88de45b3bf0873ae2eae4bc, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.708
+    pitch: 1
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: Slash
+    clip: {fileID: 8300000, guid: d2af27cc5fa15427f839d4dcfc4b71d0, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: Fire
+    clip: {fileID: 8300000, guid: 8b61274ec30444c5486b99b69d38323f, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: SomebodyHelpsme
+    clip: {fileID: 8300000, guid: 689e0f0943378496982b6df74f305860, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1.2
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: TransformStorm
+    clip: {fileID: 8300000, guid: 5dfb8e8b9749b4502af5ba767dd00044, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: Urgh
+    clip: {fileID: 8300000, guid: 987826d7e6d064099b87e410b801512e, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1.2
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: SacredRice
+    clip: {fileID: 8300000, guid: ab4b84aebeb0740e1a10bc4d7d9f8e5f, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.458
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: StraightDagger
+    clip: {fileID: 8300000, guid: 7d8fe273ea5e74580b0e89a95c21fdd5, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.741
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: SpreadDagger
+    clip: {fileID: 8300000, guid: 7d8fe273ea5e74580b0e89a95c21fdd5, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1.34
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: Impact
+    clip: {fileID: 8300000, guid: 95b565e3de246411d9686619ff9041c3, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: NavigationDagger
+    clip: {fileID: 8300000, guid: 9875a02bf8e6f413bbe77adfca900e82, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: PlayerHit
+    clip: {fileID: 8300000, guid: fa2234370f2a2463b93762f4470b9e01, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 0
+    source: {fileID: 0}
+  - name: HandGhost
+    clip: {fileID: 8300000, guid: fa2234370f2a2463b93762f4470b9e01, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: WitchGhostAwake
+    clip: {fileID: 8300000, guid: 47071689e609e4db99e4a0d975a17615, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: HandSpawnerGhostAttack
+    clip: {fileID: 8300000, guid: c55e956e38f4e4d5a87610a834edfb2d, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1.67
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: WitchGhostAttack
+    clip: {fileID: 8300000, guid: bd591f7bed3044b7da582dd1dc9f1a28, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: BurningGhostAwake
+    clip: {fileID: 8300000, guid: f22a12dee29684abd890db8b84dc918f, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: HandSpawnerGhostAwake
+    clip: {fileID: 8300000, guid: 9ee528f074b7841cbb9f5b99cbe1e617, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1.67
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: GirlGhostSee
+    clip: {fileID: 8300000, guid: 08b4ba6cd22a9ab4986a13fff034f354, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: BoyGhostSee
+    clip: {fileID: 8300000, guid: 08b4ba6cd22a9ab4986a13fff034f354, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 0.84
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: NormalGhostSee
+    clip: {fileID: 8300000, guid: d67668d67b62e424da4ed73e6566bb34, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: WitchGhostWarp
+    clip: {fileID: 8300000, guid: 7908f7fdbdc6642f59d84b53f5f35b5d, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: WitchGhostThreaten
+    clip: {fileID: 8300000, guid: 57f5f9fc49e59cb4ca4ae0d069d09f33, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}
+  - name: BurningGhostAttack
+    clip: {fileID: 8300000, guid: 5ce6bb262e363834db2b5cdef8a21155, type: 3}
+    PlayOnAwake: 0
+    Loop: 0
+    vol: 0.478
+    pitch: 1
+    spatialBlend: 1
+    source: {fileID: 0}

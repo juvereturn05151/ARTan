@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf2a1319af86a4e039f95a97ceec2472, type: 3}
+  m_Name: DaggerLeft
+  m_EditorClassIdentifier: 
+  action: 3
+  picture: {fileID: 21300000, guid: 3bd42a85839763244b692ac4b08f1330, type: 3}
